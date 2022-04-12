@@ -1,10 +1,8 @@
-# Login page (similar, maybe)
-![image](https://user-images.githubusercontent.com/89059894/162856631-dedbdf3d-13b9-4395-aa74-b8b5f55eaa1b.png)
+# Login/sign up
+![login](https://user-images.githubusercontent.com/89059894/162869316-8c51e6bc-929b-4dce-a355-8c160137d354.png)
 
-# Sign up page
-![image](https://user-images.githubusercontent.com/89059894/162856443-f77a5faa-bffa-4c1b-8625-2e9552dac12b.png)
-
-# Background for main site page (for the actual game, and for the replays and comments section)
+# Background for main site page (similar)
+### (for the actual game, and for the replays and comments section)
 ![image](https://user-images.githubusercontent.com/89059894/162856859-2e5d5db9-ba62-485a-bb1d-14991eca6bda.png)
 
 # Omok board
