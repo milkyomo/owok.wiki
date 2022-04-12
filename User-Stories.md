@@ -61,6 +61,7 @@
 ### BONUS
 * Users are able to change their own replay from public to private from the replay's page
     * When a user changes their replay to private, their name on the game will be changed the unknown on the other player's replay profile
+    * The game will not be shown on the user's public replay display page
 
 ## Comments
   Users can leave comments on replays
