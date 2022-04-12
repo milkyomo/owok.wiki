@@ -1,4 +1,4 @@
-# Login page
+# Login page (similar)
 ![image](https://user-images.githubusercontent.com/89059894/162856631-dedbdf3d-13b9-4395-aa74-b8b5f55eaa1b.png)
 
 # Sign up page
