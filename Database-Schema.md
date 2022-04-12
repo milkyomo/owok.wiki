@@ -36,4 +36,6 @@
 | created_at     | date      | not null              |
 | updated_at     | date      | not null              |
 
+
+# Database Diagram
 ![image](https://user-images.githubusercontent.com/89059894/162881879-25ecb474-b670-4086-bbf0-0e108a721117.png)
