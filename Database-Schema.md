@@ -16,9 +16,9 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| player_one_id  | integer   | not null, references User (user.id)|
-| player_two_id  | integer   | not null, references User (user.id)|
-| winner_id      | integer   | references User (user.id)|
+| player_one_id  | integer   | not null, references User (users.id)|
+| player_two_id  | integer   | not null, references User (users.id)|
+| winner_id      | integer   | references User (users.id)|
 | moves          | varchar   | not null              |
 | is_private_one | boolean   | not null              |
 | is_private_two | boolean   | not null              |
@@ -29,8 +29,8 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| game_id        | integer   | not null, references Game (game.id)|
-| player_id      | integer   | not null, references User (user.id)|
+| game_id        | integer   | not null, references Game (games.id)|
+| player_id      | integer   | not null, references User (users.id)|
 | username       | varchar   | not null              |
 | content        | text      | not null              |
 | created_at     | date      | not null              |
