@@ -48,6 +48,7 @@
 * Players are able to recall their most recent move
     * This recall of a move will only proceed if the other player agrees to it
 * Players can choose to play against a friend on another browser
+    * Players moves have a time limit, the move is skipped when time limit is reached
 * Players can choose to play with a bot to test their skills
 
 ## Replays
