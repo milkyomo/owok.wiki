@@ -22,7 +22,7 @@
 | created_at     | date      | not null              |
 | updated_at     | date      | not null              |
 
-# Game_Users (join)
+# game_users (join)
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
