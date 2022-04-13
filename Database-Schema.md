@@ -29,8 +29,8 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| owner_id       | integer   | not null, references User (user.id)|
 | game_id        | integer   | not null, references Game (game.id)|
+| player_id      | integer   | not null, references User (user.id)|
 | username       | varchar   | not null              |
 | content        | text      | not null              |
 | created_at     | date      | not null              |
@@ -38,4 +38,4 @@
 
 
 # Database Diagram
-![image](https://user-images.githubusercontent.com/89059894/163237999-f7becf81-7a5b-4e73-96f8-c5331e0debb3.png)
+![image](https://user-images.githubusercontent.com/89059894/163240102-fa5944f4-6887-47d0-aeca-e0b50b95bb74.png)
