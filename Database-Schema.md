@@ -16,8 +16,8 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| player_one     | integer   | not null, references User (user.id)|
-| player_two     | integer   | not null, references User (user.id)|
+| player_one_id  | integer   | not null, references User (user.id)|
+| player_two_id  | integer   | not null, references User (user.id)|
 | winner_id      | integer   | references User (user.id)|
 | moves          | varchar   | not null              |
 | is_private_one | boolean   | not null              |
