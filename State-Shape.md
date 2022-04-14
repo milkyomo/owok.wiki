@@ -4,11 +4,10 @@ state = {
     session: {
         user: {}
     },
-    games: {
-        id:  { ..., users: {}, comments: {} },
-        id:  { ..., users: {}, comments: {} },
+    current_game: {
         ...,
-        all_games: [ {}, {}, {}, ... ]
+        users: {},
+        comments: {}
     }
 
 }
@@ -39,16 +38,8 @@ user: {
 ```
 ## Games
 ```
---> state.games
-games: {
-    id: {},
-    id: {},
-    ...,
-    all_games: [ {}, {}, {}, ... ]
-}
-
---> state.games[id]
-games[id]: {
+--> state.current_game
+current_game: {
     id: Number,
     player_one_id: Number,
     player_two_id: Number,
@@ -63,7 +54,7 @@ games[id]: {
     comments: {}
 }
 
---> state.games[id].user_player_one (and user_player_two)
+--> state.current_game.user_player_one (and user_player_two)
 user_player_one: {
     id: Number,
     username: ""
@@ -76,7 +67,7 @@ user_player_one: {
     updated_at: Date
 }
 
---> state.games[id].comments
+--> state.current_game.comments
 comments: {
     id: Number,
     game_id: Number,
@@ -86,10 +77,3 @@ comments: {
     created_at: Date,
     updated_at: Date
 }
-
---> state.games.all_games
-all_games: [
-    {
-        ?
-    }
-]
