@@ -8,7 +8,7 @@ This web app uses the following API routes to dynamically update the page to cre
 > * GET api/games/
 * Logged in users may access a particular game
 > * GET api/games/:game_id
-* Logged in users may access their own games
+* Logged in users may access a list of a user's games
 > * GET api/games/user/:user_id
 * Logged in users may create their own games
 > * POST api/games/
