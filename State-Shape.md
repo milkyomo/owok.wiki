@@ -5,8 +5,8 @@ state = {
         user: {}
     },
     games: {
-        id:  { ..., users: {}, comments: {}, all_comments: [] },
-        id:  { ..., users: {}, comments: {}, all_comments: [] },
+        id:  { ..., users: {}, comments: {} },
+        id:  { ..., users: {}, comments: {} },
         ...,
         all_games: [ {}, {}, {}, ... ]
     }
