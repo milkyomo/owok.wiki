@@ -57,9 +57,6 @@
 * Users are able to access their own game replays, which can be accessed through the nav bar menu
 * The Replay page will display a list of games that the user has played
 * Users are able to select a game and click through each move of the game, which will be displayed on a gameboard grid
-* Users are able to delete their own replay from the replay's page
-
-### BONUS
 * Users are able to change their own replay from public to private from the replay's page
     * When a user changes their replay to private, their name on the game will be changed the unknown on the other player's replay profile
     * The game will not be shown on the user's public replay display page
