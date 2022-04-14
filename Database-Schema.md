@@ -8,7 +8,7 @@
 | wins           | integer   | not null              |
 | losses         | integer   | not null              |
 | draws          | integer   | not null              |
-| sprite_id      | integer   | not null              |
+| sprite_url     | varchar   | not null              |
 | created_at     | date      | not null              |
 | updated_at     | date      | not null              |
 
@@ -16,20 +16,14 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
+| player_one_id  | integer   | not null, references User (users.id)|
+| player_two_id  | integer   | not null, references User (users.id)|
+| winner_id      | integer   | not null              |
 | moves          | varchar   | not null              |
 | is_private_one | boolean   | not null              |
 | is_private_two | boolean   | not null              |
 | created_at     | date      | not null              |
 | updated_at     | date      | not null              |
-
-# game_users (join)
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| game_id        | integer   | not null, references Game (games.id)|
-| player_id      | integer   | not null, references User (users.id)|
-| move_first     | boolean   | not null              |
-| is_winner      | boolean   | not null              |
 
 # Comments
 | column name    | data type | details               |
@@ -44,4 +38,4 @@
 
 
 # Database Diagram
-![image](https://user-images.githubusercontent.com/89059894/163276312-40af7282-57d2-45a1-94eb-42166d6e51f8.png)
+![image](https://user-images.githubusercontent.com/89059894/163325582-e90face3-8c00-4b96-80f3-c4ce00766b4b.png)
