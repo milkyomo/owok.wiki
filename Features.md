@@ -9,14 +9,17 @@ Owok is a recreation of a game called Omok, which is essentially a connect 5 gam
 ## 2. Hosting on Heroku
 
 ## 3. Gameboard Area
-* Users are able to place pieces on a board to play a game of owok
+* Users are able to place pieces on a board to play a game of Owok
 * The rules of the game are simple: successfully place 5 pieces in a row to win! 😋
-### BONUS
 * Players are able to play against a friend on another browser
+* Users are able to spectate and chat in other games
+### BONUS
 * Players are able to play against a bot to test their skills
 
 ## 4. Replays
-* Users are able to create and delete their own replays
+* Users are able to create their own replays
+* Users are able to edit the privacy of their own replays
+    * Privated games will not show up on the user's profile, and their names will become "???" on the other player's profile, as well as the browse page
 * Users are able to see their replays, as well as other users' replays
 
 ## 5. Comments
