@@ -22,7 +22,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * Logged in users may access their own comment
 > * GET api/comments/:comment_id
 * Logged in users may post a comment
-> * POST api/comments/:game_id
+> * POST api/comments/
 * Logged in users may edit their own comments
 > * PUT api/comments/:comment_id
 * Logged in users may delete their own comments
