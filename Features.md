@@ -11,9 +11,10 @@ Owok is a recreation of a game called Omok, which is essentially a connect 5 gam
 ## 3. Gameboard Area
 * Users are able to place pieces on a board to play a game of Owok
 * The rules of the game are simple: successfully place 5 pieces in a row to win! 😋
+
+### BONUS
 * Players are able to play against a friend on another browser
 * Users are able to spectate and chat in other games
-### BONUS
 * Players are able to play against a bot to test their skills
 
 ## 4. Replays
